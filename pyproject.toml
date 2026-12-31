@@ -1,0 +1,36 @@
+[project]
+name = "production-api-v2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Muhammad Waqas Khan", email = "combatant936@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.170.7",
+    "langchain>=1.7.1",
+    "langchain-groq>=1.2.1",
+    "langgraph>=1.3.6",
+    "langsmith>=0.18.4",
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.5",
+    "slowapi>=0.1.10",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+production-api-v2 = "production_api_v2:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+]
